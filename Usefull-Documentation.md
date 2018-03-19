@@ -9,3 +9,4 @@
   - Free IP cores: opencores.org bzw librecores.org
 
 - GNU Radio Turtorials: https://wiki.gnuradio.org/index.php/Guided_Tutorials
+- GNU Radio Manual : https://gnuradio.org/doc/doxygen/
