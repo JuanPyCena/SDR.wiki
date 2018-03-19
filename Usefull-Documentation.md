@@ -7,3 +7,5 @@
 - FPGA-HDL Sources
   - HDL für das ARRADIO: https://github.com/analogdevicesinc/hdl/tree/master/projects/arradio
   - Free IP cores: opencores.org bzw librecores.org
+
+- GNU Radio Turtorials: https://wiki.gnuradio.org/index.php/Guided_Tutorials
